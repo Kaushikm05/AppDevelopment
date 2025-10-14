@@ -1,0 +1,33 @@
+/* src/App.css */
+
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.App header {
+  background-color: #909791;
+  padding: 20px;
+  color: rgb(255, 252, 252);
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.App header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+button {
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
